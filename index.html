@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>YORAM SCHOOL</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        background: #0b1f3a;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+      }
+
+      /* Background */
+      .background {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+          url("data/school.jpg");
+
+        background-size: cover;
+        background-position: center;
+
+        z-index: -1;
+      }
+
+      /* Logo */
+      .logo {
+        width: 120px;
+        margin-top: 20px;
+        margin-bottom: 30px;
+      }
+
+      /* Menu */
+      .menu {
+        width: 100%;
+        max-width: 400px;
+
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      /* Links */
+      .menu a {
+        text-decoration: none;
+        color: white;
+
+        background: rgba(255, 255, 255, 0.15);
+
+        padding: 15px;
+
+        text-align: center;
+
+        border-radius: 10px;
+
+        font-size: 18px;
+        font-weight: bold;
+
+        backdrop-filter: blur(5px);
+
+        transition: 0.3s;
+      }
+
+      /* Hover */
+      .menu a:hover {
+        background: white;
+        color: #0b1f3a;
+      }
+
+      /* Mobile */
+      @media (max-width: 600px) {
+        .logo {
+          width: 90px;
+        }
+
+        .menu a {
+          font-size: 16px;
+          padding: 12px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Background -->
+    <div class="background"></div>
+
+    <!-- Logo -->
+    <img src="logo.png" alt="School Logo" class="logo" />
+
+    <!-- Menu -->
+    <div class="menu">
+      <a href="home.html">Home</a>
+
+      <a href="about.html">About</a>
+
+      <a href="scheme-of-work.html"> Scheme of Work </a>
+
+      <a href="management-and-staff.html"> Management & Staff </a>
+
+      <a href="examination-Question-Bank.html"> Examination Question Bank </a>
+
+      <a href="reportsheetportal.html"> Report Sheet Portal </a>
+
+      <a href="bursary.html"> Bursary </a>
+
+      <a href="enquiry.html"> Enquiry </a>
+
+      <a href="youtube.html"> YouTube </a>
+
+      <a href="whatsapp.html"> WhatsApp </a>
+
+      <a href="gmail.html"> Gmail </a>
+    </div>
+  </body>
+</html>
